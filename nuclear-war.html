@@ -101,14 +101,14 @@
   h1 {
     font-family: var(--serif);
     font-weight: 400;
-    font-size: clamp(1.9rem, 5vw, 2.6rem);
+    font-size: clamp(2.2rem, 6vw, 3rem);
     line-height: 1.08;
     margin: 0;
     color: var(--text);
   }
   h1 .subline { display: inline-block; }
   h1 em { color: var(--gold); }
-  h1 .emoji { font-style: normal; font-synthesis: none; display: inline-block; }
+  h1 .emoji { font-style: normal; font-synthesis: none; display: inline-block; font-size: 0.65em; vertical-align: 0.12em; margin-left: 0.08em; }
 
   .club {
     font-family: var(--serif);
@@ -877,7 +877,7 @@
 
 <script>
   const CONFIG = {
-    headline: "Reader's Choice<br><span class=\"subline\"><em>Let's rate it!</em> <span class=\"emoji\">🦉</span></span>",
+    headline: "<em>Let's rate it!</em> <span class=\"emoji\">🦉</span>",
     clubName: "Sunday Night Book Club",
     bookTitle: "Nuclear War: A Scenario",
     bookAuthor: "Annie Jacobsen",
